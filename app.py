@@ -1,1 +1,1 @@
-Implement EMI calculation"
+Implement EMI calculation""Add loan input validation"
